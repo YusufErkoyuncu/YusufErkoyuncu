@@ -15,6 +15,7 @@ I’m a second-year Computer Engineering student at Istanbul Aydın University, 
 | **Eksen Core** | macOS development build | Developing a local-first tool for shared project context, reusable workflows and task handoffs between Codex and Claude Code. |
 | [**Squish Up**](https://yusuferkoyuncu.github.io/SquishUp/) | Published on the App Store and Google Play | Lead product design and releases at Eksen Works. Define game mechanics, review AI-assisted changes and test and debug the Kotlin and SwiftUI builds. |
 | [**LingoClue**](https://github.com/YusufErkoyuncu/LingoClue) | In development | Develop an offline language-learning app with vocabulary and grammar practice and progress tracking. Review and test changes across Android and iOS. The public repository hosts support and privacy pages. |
+| [**Guess My Grade**](https://github.com/YusufErkoyuncu/guess-my-grade) | Python prototype | Evaluate a decision tree against a simple baseline for estimating final mathematics grades from the UCI Student Performance dataset. |
 | **ScreenMind** | Prototype | Experiment with screenshot organization and on-device AI in a Flutter app for Android and iOS. |
 
 ## Skills
