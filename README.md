@@ -19,12 +19,12 @@ I’m a second-year Computer Engineering student at Istanbul Aydın University, 
 
 ## Skills
 
-- **Programming.** C++ is my main language. I also work with Python and C, have used Java in coursework and am learning Rust.
-- **Mobile and web.** I work with Kotlin, SwiftUI and Flutter in AI-assisted development, with an emphasis on reviewing changes, testing, debugging and releasing builds. I also use HTML and CSS.
+- **Programming.** C++ is my main language. I also work with Python and C and am learning Rust.
+- **Mobile and web.** I work with Kotlin and SwiftUI in AI-assisted development, with an emphasis on reviewing changes, testing, debugging and releasing builds. I also use HTML and CSS.
 - **Tools.** Git, GitHub, Xcode, Android Studio and Logcat.
 
 ## Education and volunteering
 
-- **Istanbul Aydın University.** Computer Engineering and Artificial Intelligence and Data Science double major. GPA 3.92/4.00. Relevant coursework includes data structures, discrete mathematics, object-oriented programming and numerical methods.
+- **Istanbul Aydın University.** Computer Engineering and Artificial Intelligence and Data Science double major. GPA 3.92/4.00. Ranked first among 132 second-year Computer Engineering students as of November 2026. Relevant coursework includes data structures, discrete mathematics, object-oriented programming and numerical methods.
 - **İlksenol Gençlik.** Unpaid Volunteer Project Assistant since November 2026.
 - **Erasmus+ Virtual Components.** Participated in a youth exchange in North Macedonia in 2025 and received a Youthpass certificate.
