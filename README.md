@@ -2,43 +2,29 @@
   <img src="./assets/eksen-works-banner.png" alt="Eksen Works" width="100%" />
 </p>
 
-# Hi, I'm Yusuf Eren Erkoyuncu
+# Yusuf Eren Erkoyuncu
 
-Computer Engineering & AI and Data Engineering Double Major | Full-Stack & Mobile Development | AI-Assisted Product Development
+I’m a second-year Computer Engineering student at Istanbul Aydın University, where I study in English and pursue a double major in Artificial Intelligence and Data Science. Based in Istanbul, Türkiye, I build mobile products and explore how AI coding assistants can share project context and hand off work while developers stay in control.
 
-I am a second-year Computer Engineering student at Istanbul Aydin University, pursuing a simultaneous double major in AI and Data Engineering (English). My GPA is **3.92/4.00**, and I rank **second in my Computer Engineering department**. I am based in Istanbul, Türkiye.
+[Portfolio](https://yusuferkoyuncu.github.io/) · [LinkedIn](https://www.linkedin.com/in/yusuf-eren-erkoyuncu-0381a6358/)
 
-[LinkedIn](https://www.linkedin.com/in/yusuf-eren-erkoyuncu-0381a6358/) · [Eksen Works](https://yusuferkoyuncu.github.io/) · [Squish Up](https://yusuferkoyuncu.github.io/SquishUp/) · [LingoClue](https://github.com/YusufErkoyuncu/LingoClue)
+## Selected projects
 
-## About
-
-I am developing my skills in full-stack development, including frontend and backend, as well as mobile applications and mobile games. My studies and practice with **Python, Java, C, and C++** cover object-oriented programming (OOP) and file handling. I also work with HTML/CSS, Git, and GitHub.
-
-My personal coding proficiency in **Kotlin, SwiftUI, and Flutter is basic**. I develop mobile products with AI assistance, working on product design, feature definition, game mechanics, testing, debugging, integrations, and store releases.
-
-I aim to deepen my knowledge and practical experience in Python-based artificial intelligence, data science, machine learning, data analytics, and data visualization. These are areas I am working toward as I continue my studies and build products.
-
-## Projects
-
-| Project | Status | My work |
+| Project | Status | What I do |
 | --- | --- | --- |
-| [Squish Up](https://yusuferkoyuncu.github.io/SquishUp/) | Published on the App Store and Google Play | A mobile game whose design and development process I lead under Eksen Works. Android uses Kotlin; iOS uses SwiftUI. With AI assistance, I work on product design, game mechanics, testing, debugging, ad integrations, leaderboards, and store publishing. |
-| [LingoClue](https://github.com/YusufErkoyuncu/LingoClue) | In development | A mobile language-learning game. I work on product ideas, task structure, testing, reviewing results, and debugging with AI assistance. The public repository contains privacy and support pages. |
-| ScreenMind | Personal project | Another of my software project efforts. |
+| **Eksen Core** | macOS development build | Developing a local-first tool for shared project context, reusable workflows and task handoffs between Codex and Claude Code. |
+| [**Squish Up**](https://yusuferkoyuncu.github.io/SquishUp/) | Published on the App Store and Google Play | Lead product design and releases at Eksen Works. Define game mechanics, review AI-assisted changes and test and debug the Kotlin and SwiftUI builds. |
+| [**LingoClue**](https://github.com/YusufErkoyuncu/LingoClue) | In development | Develop an offline language-learning app with vocabulary and grammar practice and progress tracking. Review and test changes across Android and iOS. The public repository hosts support and privacy pages. |
+| **ScreenMind** | Prototype | Experiment with screenshot organization and on-device AI in a Flutter app for Android and iOS. |
 
-## Skills and tools
+## Skills
 
-- **Programming:** Python, Java, C, C++ — coursework and practice covering OOP and file handling
-- **Web:** HTML, CSS; developing my frontend and backend skills
-- **Mobile:** Kotlin, SwiftUI, Flutter — basic personal coding proficiency, used in an AI-assisted development workflow
-- **Version control:** Git, GitHub
-- **Development tools:** VS Code, Xcode, Android Studio
-- **Product development:** product design, testing, debugging, integrations, and app store publishing with AI assistance
+- **Programming.** C++ is my main language. I also work with Python and C, have used Java in coursework and am learning Rust.
+- **Mobile and web.** I work with Kotlin, SwiftUI and Flutter in AI-assisted development, with an emphasis on reviewing changes, testing, debugging and releasing builds. I also use HTML and CSS.
+- **Tools.** Git, GitHub, Xcode, Android Studio and Logcat.
 
-## Eksen Works
+## Education and volunteering
 
-Eksen Works is the studio name under which I publish my software and mobile applications. Squish Up is available on the App Store and Google Play.
-
-## International experience
-
-I participated in the **Virtual Components Erasmus+ youth exchange** in North Macedonia from **24 August to 1 September 2025**, with participation documented by a **Youthpass certificate**. I value intercultural communication, teamwork, and learning from different perspectives.
+- **Istanbul Aydın University.** Computer Engineering and Artificial Intelligence and Data Science double major. GPA 3.92/4.00. Relevant coursework includes data structures, discrete mathematics, object-oriented programming and numerical methods.
+- **İlksenol Gençlik.** Unpaid Volunteer Project Assistant since November 2026.
+- **Erasmus+ Virtual Components.** Participated in a youth exchange in North Macedonia in 2025 and received a Youthpass certificate.
